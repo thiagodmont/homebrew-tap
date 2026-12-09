@@ -2,38 +2,41 @@
 class Monoban < Formula
   desc "Keyboard-first kanban board, from your terminal"
   homepage "https://monoban.dev"
-  version "1.27.0"
+  version "1.28.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.27.0/monoban-1.27.0-darwin-arm64.tar.gz"
-      sha256 "cab8c3053ab708ac4b4ad65b8573473a53d9c381b64fc52e4ec7dd05aca8775d"
+      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.28.0/monoban-1.28.0-darwin-arm64.tar.gz"
+      sha256 "5580c71ddcdd2863bcb86fe65ce0e9d458c78d1ec7d22750b69240429738c14d"
     end
     on_intel do
-      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.27.0/monoban-1.27.0-darwin-x64.tar.gz"
-      sha256 "1652e4b0488e45cd4781509c078846b647f843728da671ebdcb2821daa02c35d"
+      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.28.0/monoban-1.28.0-darwin-x64.tar.gz"
+      sha256 "8872ec157dfd1df748c378da235c0a9f9cc153534d1f9436940f8a7ce7da0732"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.27.0/monoban-1.27.0-linux-arm64.tar.gz"
-      sha256 "a9f92373d6c2ff5d7f4a334e3482fe3ccdd65ad01673b8629daab74846c404fa"
+      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.28.0/monoban-1.28.0-linux-arm64.tar.gz"
+      sha256 "e1fc84cca385ae43f4cd6422b556435902a133a5df392f14dd6e68210262a805"
     end
     on_intel do
-      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.27.0/monoban-1.27.0-linux-x64.tar.gz"
-      sha256 "bfcb661b90fcacbffdedd9af4a55909f5adfbe845651fdd8b8777d25e3cc1209"
+      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.28.0/monoban-1.28.0-linux-x64.tar.gz"
+      sha256 "52407966ce3dc39f8c52e9d9d8c35f052c8f1a9e644e28064a34b34c5a74a73e"
     end
   end
 
   def install
     bin.install "monoban"
+    # The runner's icon in the menu bar (MON-472): monoban finds it in libexec, beside its bin; off the PATH.
+    libexec.install "monoban-menubar" if OS.mac?
     generate_completions_from_executable(bin/"monoban", "completion")
   end
 
   test do
     assert_equal version.to_s, shell_output("#{bin}/monoban --version").strip
     assert_match "not signed in", shell_output("#{bin}/monoban whoami 2>&1", 4)
+    assert_predicate libexec/"monoban-menubar", :executable? if OS.mac?
   end
 end
