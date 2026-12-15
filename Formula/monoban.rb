@@ -2,28 +2,28 @@
 class Monoban < Formula
   desc "Keyboard-first kanban board, from your terminal"
   homepage "https://monoban.dev"
-  version "1.38.0"
+  version "1.39.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.38.0/monoban-1.38.0-darwin-arm64.tar.gz"
-      sha256 "b373ba9aa7755bcc7ec6b44e7230d45b0e812baa2e9b3b8b422bc4cea57f2e08"
+      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.39.0/monoban-1.39.0-darwin-arm64.tar.gz"
+      sha256 "e353dba65167148fc0915910aeb0ac6fe22240353f0e10635516ff0a08a8c06f"
     end
     on_intel do
-      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.38.0/monoban-1.38.0-darwin-x64.tar.gz"
-      sha256 "f8ede73756725490c2258a4afc1472c4ead381e8171b230b098d6ba52fce5015"
+      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.39.0/monoban-1.39.0-darwin-x64.tar.gz"
+      sha256 "c649f0cb47a3b5c8dad235b59d6315d4a93302105c93e03ecd62eb29f02767dc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.38.0/monoban-1.38.0-linux-arm64.tar.gz"
-      sha256 "b00297a97425cd6bfdc5a0c423ce7707b5094aa1e33dd0e7e3b1b4ff255014c8"
+      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.39.0/monoban-1.39.0-linux-arm64.tar.gz"
+      sha256 "d050f2a7052c8e708580081592d2548990608582457050b89c12ae214d0eb1d5"
     end
     on_intel do
-      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.38.0/monoban-1.38.0-linux-x64.tar.gz"
-      sha256 "9a8ca6b377a3cec8fdbe73bd6b2b0f6ca7ea6533e39f80b051ea9671c472e927"
+      url "https://github.com/thiagodmont/homebrew-tap/releases/download/monoban-v1.39.0/monoban-1.39.0-linux-x64.tar.gz"
+      sha256 "cd1518d138d8a9d6d110dd2faf3ad19eec5d2dbc442e2d76b8baa9554d7630a8"
     end
   end
 
