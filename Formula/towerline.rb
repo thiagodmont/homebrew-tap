@@ -5,41 +5,45 @@
 class Towerline < Formula
   desc "One queue for every project's CI jobs"
   homepage "https://github.com/thiagodmont/towerline"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thiagodmont/towerline/releases/download/v0.1.0/towerline-0.1.0-darwin-arm64.tar.gz"
-      sha256 "06a22654d4646c38d589b8dcb4e9eed7443487f8621e33e6a8d7b01aede5d5e6"
+      url "https://github.com/thiagodmont/towerline/releases/download/v0.2.0/towerline-0.2.0-darwin-arm64.tar.gz"
+      sha256 "ec731a2e6ace2c2393388bdc1cb06c0d593f390fcbf9192eaa58dd0564ace088"
     end
     on_intel do
-      url "https://github.com/thiagodmont/towerline/releases/download/v0.1.0/towerline-0.1.0-darwin-x64.tar.gz"
-      sha256 "97772364ed49a3eeb831ca9ad247c6b9d5468a90bacb7c6ec38e0df9c70d1449"
+      url "https://github.com/thiagodmont/towerline/releases/download/v0.2.0/towerline-0.2.0-darwin-x64.tar.gz"
+      sha256 "ff7dc6e443eeb555cab688fb4ad3d215bc2ed5927d237510810a21cb06a6e11b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thiagodmont/towerline/releases/download/v0.1.0/towerline-0.1.0-linux-arm64.tar.gz"
-      sha256 "999f2eefc11858ea5fab0dd37186847b3814b8c7a795d44efc870251a0582c68"
+      url "https://github.com/thiagodmont/towerline/releases/download/v0.2.0/towerline-0.2.0-linux-arm64.tar.gz"
+      sha256 "9cf64306ecd8398d14ea10f1fc705ec9cbadd91f0d4a1ab48be601e10df43e9e"
     end
     on_intel do
-      url "https://github.com/thiagodmont/towerline/releases/download/v0.1.0/towerline-0.1.0-linux-x64.tar.gz"
-      sha256 "4d4e45e9b473b1b1e916ece7984bfe4ab5a75d95def40217e73627fdc143184a"
+      url "https://github.com/thiagodmont/towerline/releases/download/v0.2.0/towerline-0.2.0-linux-x64.tar.gz"
+      sha256 "fb337b66035379bdfef9f95efa2facbe2ffb2f2906a8c582e5ab39029840a59c"
     end
   end
 
   def install
     bin.install "towerline"
+    # The menu bar icon's helper (`towerline menu`), off the PATH.
+    libexec.install "towerline-menubar" if OS.mac?
   end
 
   def caveats
     <<~EOS
       The agent starts on demand. To keep it running as a launchd service (macOS):
         towerline agent install
-      After an upgrade, run that again once nothing runs (`towerline ls`): the agent goes on with the
-      version it started with until then, and restarting it ends the jobs it has.
+      After an upgrade the agent restarts into the new version once nothing runs or waits.
+      One from 0.1.0 doesn't: once `towerline ls` shows nothing, run `towerline agent install`
+      again if you installed it with 0.1.0, else `towerline agent restart`.
+      To see what runs and waits in the menu bar (macOS): towerline menu
     EOS
   end
 
