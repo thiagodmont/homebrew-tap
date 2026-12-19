@@ -5,28 +5,28 @@
 class Towerline < Formula
   desc "One queue for every project's CI jobs"
   homepage "https://github.com/thiagodmont/towerline"
-  version "0.20.0"
+  version "0.21.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thiagodmont/towerline/releases/download/v0.20.0/towerline-0.20.0-darwin-arm64.tar.gz"
-      sha256 "936cde040ba4edb93a308d856de88a649dbc32d38f5a1c1d3080975599f9afc1"
+      url "https://github.com/thiagodmont/towerline/releases/download/v0.21.0/towerline-0.21.0-darwin-arm64.tar.gz"
+      sha256 "4d8aefc085793229c5f99855bde605d20c2379a61f9e33a695899e705e008041"
     end
     on_intel do
-      url "https://github.com/thiagodmont/towerline/releases/download/v0.20.0/towerline-0.20.0-darwin-x64.tar.gz"
-      sha256 "3bf719a06d38664512a4aa5723bba9a45c5cd4d726d2a44aaae05b4cdae27237"
+      url "https://github.com/thiagodmont/towerline/releases/download/v0.21.0/towerline-0.21.0-darwin-x64.tar.gz"
+      sha256 "04bc6dc3b849e7b580128201856ba1629bd0aa070bc157dae1e447a959764685"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thiagodmont/towerline/releases/download/v0.20.0/towerline-0.20.0-linux-arm64.tar.gz"
-      sha256 "655e093cda28c91ccf7257f103a3aad5e88db381f1b6caf4ecf1c6075ee168ac"
+      url "https://github.com/thiagodmont/towerline/releases/download/v0.21.0/towerline-0.21.0-linux-arm64.tar.gz"
+      sha256 "bdc2ae5d7cfa916a7c07dfbce5f52e1bf3fd559af7c3b47f40bb48c3d7bdc495"
     end
     on_intel do
-      url "https://github.com/thiagodmont/towerline/releases/download/v0.20.0/towerline-0.20.0-linux-x64.tar.gz"
-      sha256 "8d34fb4b33ce96b33dffc6208eca45b7ac0c5eb8ee44bd648f5a114ada687e46"
+      url "https://github.com/thiagodmont/towerline/releases/download/v0.21.0/towerline-0.21.0-linux-x64.tar.gz"
+      sha256 "99c6468808345a77adb4f6c4e7713bf00949902e21aafab2325ab9bf0a014e42"
     end
   end
 
