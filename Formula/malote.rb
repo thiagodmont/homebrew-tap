@@ -2,28 +2,28 @@
 class Malote < Formula
   desc "Back up Gmail to your computer, encrypted, and search it offline"
   homepage "https://github.com/thiagodmont/malote"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thiagodmont/malote/releases/download/v0.2.0/malote-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "90191b12b9f77520ddc63fd64f71977fae375f0a206efa865e7df83498f155f3"
+      url "https://github.com/thiagodmont/malote/releases/download/v0.3.0/malote-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c99db11d69599e712672ae306f77acbd36c4caf602544ca6a7c36b25b3176e0b"
     end
     on_intel do
-      url "https://github.com/thiagodmont/malote/releases/download/v0.2.0/malote-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "134456524eb4e02d55d0610d1c2e6948be775781ee318893203a8b813030329f"
+      url "https://github.com/thiagodmont/malote/releases/download/v0.3.0/malote-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "6c0476e4b0fdafc22f615b1c7528bac01e6ee1828830347fbd73795ca4977a76"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thiagodmont/malote/releases/download/v0.2.0/malote-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b5e7e9106a176130e0551194858cf6e084472a33e8961dda8d007fac4fdb410f"
+      url "https://github.com/thiagodmont/malote/releases/download/v0.3.0/malote-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1823e83bcdb023962938cccbd67e0bdcf5b109823bf72a92e13f4b773fa5ad1a"
     end
     on_intel do
-      url "https://github.com/thiagodmont/malote/releases/download/v0.2.0/malote-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6573b3722616bbe52df349fd944e6c7d3055916f04e3b2c93342aae4a0933ac2"
+      url "https://github.com/thiagodmont/malote/releases/download/v0.3.0/malote-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fbdf2a055d28d9bba9619f14103fcd1a8cf538fe0fdc9ae51e41868c1661fc94"
     end
   end
 
